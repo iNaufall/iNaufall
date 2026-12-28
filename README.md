@@ -63,10 +63,6 @@
 |--------|-------------|
 | 🔗 [Name](`Link`) | `Description`. |
 | 🔗 [Name](`Link`) | `Description`. |
-| 🔗 [Name](`Link`) | `Description`. |
-| 🔗 [Name](`Link`) | `Description`. |
-| 🔗 [Name](`Link`) | `Descriptipn`. |
-| 🔗 [Name](`Link`) | `Description`. |
 
 > 🔎 More on my [GitHub Repos »](https://github.com/iNaufall?tab=repositories)
 
@@ -76,17 +72,12 @@
 
 - 🟢 Certif Name – `Source`
 - 🟢 Certif Name – `Source`
-- 🟢 Certif Name – `Source`
-- 🟢 Certif Name – `Source`
-- 🟢 Certif Name – `Source`
 
 ---
 
 ### 🏆 Achievements
 
 -  Name – `Place`
--  Name – `Place`
--  Name – `Sub Name`
 -  Name – `Category`
 
 ---
