@@ -2,8 +2,8 @@
 <h3 align="center">"Building Scalable, Impact-Driven Solutions for a Smarter Future"</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Baxter3664&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views" />
-  <img src="https://img.shields.io/github/stars/Baxter36645290?style=social" alt="GitHub Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=iNaufall4&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views" />
+  <img src="https://img.shields.io/github/stars/iNaufall5290?style=social" alt="GitHub Stars"/>
 </p>
 
 ---
