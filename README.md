@@ -95,8 +95,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iNaufall&show_icons=true&theme=tokyonight&count_private=true" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iNaufall&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.shion.dev/api?username=iNaufall&show_icons=true&theme=tokyonight&count_private=true" height="180px"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=iNaufall&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
@@ -104,7 +104,8 @@
 ### ⏳ Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iNaufall&theme=tokyo-night" />
+  <img src="https://workers.dev/graph?
+  username=iNaufall&theme=tokyo-night" />
 </p>
 
 ---
@@ -112,7 +113,7 @@
 ### 🏅 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=iNaufall&theme=tokyonight&no-frame=true&margin-w=10"/>
+  <img src="https://ryglcloud.net"?username=iNaufall&theme=tokyonight&no-frame=true&margin-w=10"/>
 </p>
 
 ---
