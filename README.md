@@ -14,7 +14,7 @@
 - 🔧 Passionate about **backend architecture**, **API design**, and **secure systems** using Python, Flask, and SQL.
 - 🧠 Lifelong learner — driven by curiosity, collaboration, and crafting user-centric software experiences.
 - 🎯 Mission: To contribute meaningfully to innovation-driven organizations solving real-world problems.
-- 🌏 Based in **Jakarta, Indonesia** | 📩 `naufalazmiwae@gmail.com`
+- 🌏 Based in **Bandung, Indonesia** | 📩 `naufalazmiwae@gmail.com`
 
 ---
 
