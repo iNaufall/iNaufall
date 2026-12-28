@@ -104,8 +104,7 @@
 ### ⏳ Contribution Graph
 
 <p align="center">
-  <img src="https://gitshine.com/graph?
-  username=iNaufall&theme=tokyo-night"/>
+  <img src="https://gitshine.com/graph?username=iNaufall&theme=tokyo-night"/>
 </p>
 
 ---
