@@ -130,11 +130,5 @@
 
 ---
 
-### ✍️ Latest From My Blog
-
-> Coming soon: I can integrate an RSS feed or list top blog posts from [viblog.megaventure.co.in](https://viblog.megaventure.co.in). Let me know!
-
----
-
-> 💼 Open to roles in **Backend Engineering**, **Product Engineering**, or **Full-Stack Development**.  
-> 📩 Reach me: `naufalazmiwae@gmail.com`
+### ✍️ Reach Me On
+> 📩 : `naufalazmiwae@gmail.com`
