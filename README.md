@@ -24,7 +24,6 @@
   
   
   <a href="https://github.com/iNaufall"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://viblog.megaventure.co.in"><img src="https://img.shields.io/badge/Website-Viblog-blue?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
 <!--    -->
 </p>
 
