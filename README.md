@@ -104,7 +104,7 @@
 ### ⏳ Contribution Graph
 
 <p align="center">
-  <img src="https://workers.dev/graph?
+  <img src="https://workers.dev/graph/?
   username=iNaufall&theme=tokyo-night" />
 </p>
 
@@ -113,7 +113,7 @@
 ### 🏅 GitHub Trophies
 
 <p align="center">
-  <img src="https://ryglcloud.net"?username=iNaufall&theme=tokyonight&no-frame=true&margin-w=10"/>
+  <img src="https://gh-stats.com/?username=iNaufall&theme=tokyonight&no-frame=true&margin-w=10"/>
 </p>
 
 ---
