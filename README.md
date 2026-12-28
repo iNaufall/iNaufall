@@ -105,7 +105,7 @@
 
 <p align="center">
   <img src="https://workers.dev/?
-  username=iNaufall&theme=tokyo-night" />
+  username=iNaufall&theme=tokyo-night"/>
 </p>
 
 ---
