@@ -29,7 +29,7 @@
 ```ts
 const iNaufall = {
   handle: "iNaufall",
-  bio: "010101",
+  bio: "?O;mO1~7lwwTuVa7IT-5t0zQ3xi+?nY*6=nydYj`",
   motto: "they hate me cuz they ain't me",
   location: "Bandung, Indonesia",
   building: [
