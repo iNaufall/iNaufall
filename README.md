@@ -32,28 +32,24 @@
 ### 🛠️ Technical Skills
 
 **Frontend**  
-`HTML` `Description`
+`HTML` `Soon`
 
 **Backend**  
-`Description`
+`Soon`
 
 **Database**  
-`Description`
+`Soon`
 
 **Tools & Platforms**  
-`GitHub` `Visual Studio Code` `Linux` `Windows`
+`GitHub` `Visual Studio Code` `Windows`
 
 ---
 
 ### 🚀 Experience Highlights
 
 **`Achievement`**, `Source` *(`Date`)*  
-- `Description`. 
-- `Description`.
-
-**`Achievement`**, `Source` *(`Date`)*  
-- `Description`.
-- `Description`.
+- `Coming`. 
+- `Soon`.
 
 ---
 
@@ -61,8 +57,7 @@
 
 | Project | Description |
 |--------|-------------|
-| 🔗 [Name](`Link`) | `Description`. |
-| 🔗 [Name](`Link`) | `Description`. |
+| 🔗 [Name](`Link`) | `Coming Soon`. |
 
 > 🔎 More on my [GitHub Repos »](https://github.com/iNaufall?tab=repositories)
 
@@ -70,15 +65,13 @@
 
 ### 📜 Certifications
 
-- 🟢 Certif Name – `Source`
-- 🟢 Certif Name – `Source`
+- 🟢 Name – `Soon`
 
 ---
 
 ### 🏆 Achievements
 
--  Name – `Place`
--  Name – `Category`
+-  Name – `Soon`
 
 ---
 
