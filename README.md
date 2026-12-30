@@ -1,6 +1,6 @@
 <!-- Hero Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,45:1a1b27,100:3b4261&text=iNaufall&fontSize=56&fontColor=c0caf5&fontAlignY=38&desc= ?O;mO1~7lwwTuVa7IT-5t0zQ3xi+?nY*6=nydYj` %20%20%C2%B7%20%20Bandung%2C%20Indonesia&descSize=18&descColor=7aa2f7&descAlignY=60&animation=fadeIn" alt="iNaufall banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,45:1a1b27,100:3b4261&text=iNaufall&fontSize=56&fontColor=c0caf5&fontAlignY=38&desc=?O;mO1~7lwwTuVa7IT-5t0zQ3xi+?nY*6=nydYj`%20%20%C2%B7%20%20Bandung%2C%20Indonesia&descSize=18&descColor=7aa2f7&descAlignY=60&animation=fadeIn" alt="iNaufall banner" />
 </p>
 
 <!-- Typing Tagline -->
