@@ -109,7 +109,7 @@
 ---
 
 ### 🧩 Currently Exploring
-> Name
+> Coming Soon
 
 ---
 
