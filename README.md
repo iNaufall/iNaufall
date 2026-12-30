@@ -6,7 +6,7 @@
 <!-- Typing Tagline -->
 <p align="center">
   <a href="https://github.com/iNaufall">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=7DCFFF&center=true&vCenter=true&width=640&lines=%22they+hate+me+cuz+they+ain't+me%22;Building+MCP+servers+%26+DeFi+security+tooling;TypeScript+%C2%B7+Solidity+%C2%B7+Next.js+%C2%B7+PostgreSQL;Shipping+clean+code.+Zero+noise." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=7DCFFF&center=true&vCenter=true&width=640&lines=%22they+hate+me+cuz+they+ain't+me%22;Building+the+world+%26+Changes+my+mind;TypeScript+%C2%B7+Solidity+%C2%B7+Next.js+%C2%B7+PostgreSQL;Shipping+clean+code.+Zero+noise." alt="Typing SVG" />
   </a>
 </p>
 
